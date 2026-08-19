@@ -1,0 +1,54 @@
+name: Eventum-Core
+version: "0.1.0-alpha"
+main: net.eventum.core.EventumPlugin
+api-version: "26.2"
+
+authors:
+  - _Fqbi
+
+description: >
+  Lightweight modular event framework for Paper servers
+  and Minecraft networks.
+
+commands:
+  eventum:
+    description: Verwaltet Eventum-Events
+    usage: /eventum <create|list|info|start|stop|reload>
+    aliases:
+      - events
+
+permissions:
+  eventum.admin:
+    description: Vollzugriff auf Eventum
+    default: op
+    children:
+      eventum.create: true
+      eventum.list: true
+      eventum.info: true
+      eventum.start: true
+      eventum.stop: true
+      eventum.reload: true
+
+  eventum.create:
+    description: Erlaubt das Erstellen von Events
+    default: op
+
+  eventum.list:
+    description: Erlaubt das Auflisten von Events
+    default: op
+
+  eventum.info:
+    description: Erlaubt das Anzeigen von Event-Informationen
+    default: op
+
+  eventum.start:
+    description: Erlaubt das Starten von Events
+    default: op
+
+  eventum.stop:
+    description: Erlaubt das Stoppen von Events
+    default: op
+
+  eventum.reload:
+    description: Erlaubt das Neuladen von Events
+    default: op

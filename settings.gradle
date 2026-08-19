@@ -1,0 +1,4 @@
+rootProject.name = 'Eventum'
+
+include 'eventum-api'
+include 'eventum-core'

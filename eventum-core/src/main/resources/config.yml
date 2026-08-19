@@ -1,0 +1,4 @@
+# Eventum-Konfiguration
+
+# Standard-Fallback-Welt für Events ohne eigene fallback_world-Konfiguration.
+default-fallback-world: "world"
